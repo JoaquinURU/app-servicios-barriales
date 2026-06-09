@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios Barriales</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Servicios Barriales</h1>
+        <p>Todo lo que necesitás, a la vuelta de tu casa</p>
+        <a href="registro.html" style="display: inline-block; margin-top: 1rem; color: #ffffff; background-color: rgba(255,255,255,0.15); padding: 0.5rem 1rem; border-radius: 20px; text-decoration: none; font-size: 0.85rem; font-weight: 600; transition: background 0.2s;">
+            ➕ Registrar mi Comercio
+        </a>
+    </header>
+
+    <main>
+        <section class="filtros">
+            <input type="text" id="buscador" placeholder="¿Qué estás buscando? (ej: peluquería)">
+            <div class="botones-categoria">
+                <button class="btn-cat" data-categoria="todos">Todos</button>
+                <button class="btn-cat" data-categoria="feria">Ferias</button>
+                <button class="btn-cat" data-categoria="peluqueria">Peluquerías</button>
+                <button class="btn-cat" data-categoria="restaurante">Restaurantes</button>
+            </div>
+        </section>
+
+        <section id="contenedor-comercios" class="grilla-comercios">
+            </section>
+    </main>
+
+    <footer>
+        <p>App creada por <strong>Florencia Codesal</strong> y <strong>Joaquin Capparelli</strong></p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

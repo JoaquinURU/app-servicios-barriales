@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Comercio - Servicios Barriales</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Uní tu Comercio</h1>
+        <p>Formá parte de la red de servicios de tu barrio</p>
+    </header>
+
+    <main style="max-width: 600px; margin: -2rem auto 2rem auto; padding: 0 1.5rem;">
+        <div style="background-color: var(--bg-card); padding: 2.5rem; border-radius: var(--radius-lg); border: 1px solid var(--border-color); box-shadow: var(--shadow);">
+            
+            <form id="form-registro" style="display: flex; flex-direction: column; gap: 1.25rem;">
+                
+                <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                    <label style="font-weight: 600; font-size: 0.9rem; color: var(--text-main);">Nombre del Comercio</label>
+                    <input type="text" required placeholder="Ej: Las Delicias" style="width: 100%; padding: 0.85rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); outline: none; font-size: 1rem; color: var(--text-main);">
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                    <label style="font-weight: 600; font-size: 0.9rem; color: var(--text-main);">Categoría Principal</label>
+                    <select required style="width: 100%; padding: 0.85rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background-color: white; outline: none; font-size: 1rem; color: var(--text-main); cursor: pointer;">
+                        <option value="feria">Ferias</option>
+                        <option value="peluqueria">Peluquería</option>
+                        <option value="restaurante">Restaurante</option>
+                    </select>
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                    <label style="font-weight: 600; font-size: 0.9rem; color: var(--text-main);">Descripción del Servicio</label>
+                    <textarea required rows="3" placeholder="Contanos qué ofrecés..." style="width: 100%; padding: 0.85rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); outline: none; font-size: 1rem; color: var(--text-main); resize: vertical; font-family: inherit;"></textarea>
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                    <label style="font-weight: 600; font-size: 0.9rem; color: var(--text-main);">Dirección Física</label>
+                    <input type="text" required placeholder="Ej: Av. Rivera 2345" style="width: 100%; padding: 0.85rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); outline: none; font-size: 1rem; color: var(--text-main);">
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                    <label style="font-weight: 600; font-size: 0.9rem; color: var(--text-main);">WhatsApp de Contacto</label>
+                    <input type="tel" required placeholder="Ej: 59899123456" style="width: 100%; padding: 0.85rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); outline: none; font-size: 1rem; color: var(--text-main);">
+                </div>
+
+                <button type="submit" class="btn-whatsapp" style="border: none; cursor: pointer; margin-top: 1rem; width: 100%; padding: 1rem;">
+                    Enviar Solicitud de Registro
+                </button>
+            </form>
+
+            <a href="index.html" style="display: block; text-align: center; margin-top: 1.75rem; color: var(--primary); font-weight: 700; text-decoration: none; font-size: 0.9rem; transition: color 0.2s;">
+                ← Volver a la Página de Inicio
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <p>App creada por <strong>Florencia Codesal</strong> y <strong>Joaquin Capparelli</strong></p>
+    </footer>
+
+</body>
+</html>
